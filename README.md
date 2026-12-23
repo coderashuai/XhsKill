@@ -18,7 +18,7 @@ XhsKill 是面向 Android 小红书的模块，主要围绕界面精简、减少
 
 | 微信支付 | 支付宝 |
 | :---: | :---: |
-| <img src="https://github.com/coderashuai/Quark-Kill/raw/main/doc/img/wx.jpg" alt="微信赞助二维码" width="200"> | <img src="https://github.com/coderashuai/Quark-Kill/raw/main/doc/img/alipay.jpg" alt="支付宝赞助二维码" width="200"> |
+| <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/wechat.webp" alt="微信赞助二维码" width="280"> | <img src="https://raw.githubusercontent.com/coderashuai/Quark-Kill/main/alipay.webp" alt="支付宝赞助二维码" width="280"> |
 
 ## QQ 群维护
 
